@@ -1,4 +1,4 @@
-# TermSensei 🥋
+# TermSensei By KUSH 🥋
 
 **The Hacker's CLI Companion.**
 
